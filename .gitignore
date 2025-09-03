@@ -31,8 +31,6 @@ coverage/
 bower_components/
 
 # dotenv environment variables file
-.env
-.env.local
 .env.development.local
 .env.test.local
 .env.production.local
@@ -42,7 +40,6 @@ dist/
 build/
 
 # IDEs and editors
-.vscode/
 .idea/
 *.suo
 *.ntvs*
@@ -97,3 +94,4 @@ public/
 
 # TernJS port file
 .tern-port
+config.bat
